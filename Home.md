@@ -21,12 +21,12 @@ Then, only one command is required to start zhaoxinwo service: `bash run.sh`
 Starting zhaoxinwo website
 ---
 
-Run `cd ui && ./run_server.sh` will start website at port 8090.
+Running `cd ui && ./run_server.sh` will start website at port 8090.
 
 
 Data exporting/importing
 ---
 
-Export to $SOMEWHERE: `./adapter export $SOMEWHERE`
+Export data to $SOMEWHERE: `./adapter export $SOMEWHERE`
 
-Import from $SOMEWHERE: `./adapter import $SOMEWHERE`
+Import data from $SOMEWHERE: `./adapter import $SOMEWHERE`
