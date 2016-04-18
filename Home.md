@@ -1,7 +1,9 @@
 Dependencies installation
 ---
 
-zhaoxinwo is written in native Python. We use MongoDB store data. So you need to install Python2.7 and MongoDB first. Then install the Python libraries via requirements file: `pip install -r requirements`.
+zhaoxinwo is written in native Python. We use MongoDB store data. So you need to install Python2.7 and MongoDB first: `sudo apt-get install python2.7-dev python-pip mongodb gawk`
+
+Then install the Python libraries via requirements file: `pip install -r requirements`.
 
 *Virtualenv is recommended for isolating your development environment.*
 
