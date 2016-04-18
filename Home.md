@@ -27,6 +27,6 @@ Running `cd ui && ./run_server.sh` will start website at port 8090.
 Data exporting/importing
 ---
 
-Export data to $SOMEWHERE: `./adapter export $SOMEWHERE`
+Export data to $SOMEWHERE: `./adapter.sh export $SOMEWHERE`
 
-Import data from $SOMEWHERE: `./adapter import $SOMEWHERE`
+Import data from $SOMEWHERE: `./adapter.sh import $SOMEWHERE`
