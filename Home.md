@@ -19,7 +19,7 @@ mkdir -p ./link-spider/output; NOW=$(date +%s); echo '{"douban:257523": {"reply_
 
 Then, only one command is required to start zhaoxinwo service: `bash run.sh`.
 
-*Setting up it to run at 23：00 every day by adding `00 23 * * * cd $REPO && nohup bash run.sh &` to cron jobs is recommended.*
+*Setting up zhaoxinwo service to run at 23：00 every day by adding `00 23 * * * cd $REPO && nohup bash run.sh &` to cron jobs is recommended.*
 
 
 Starting zhaoxinwo website
