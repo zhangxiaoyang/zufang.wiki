@@ -17,7 +17,8 @@ You should create `link.meta` file use the following scripts. zhaoxinwo's spider
 mkdir -p ./link-spider/output; NOW=$(date +%s); echo '{"douban:257523": {"reply_time": '"$NOW"'}, "douban:sweethome": {"reply_time": '"$NOW"'}, "douban:262626": {"reply_time": '"$NOW"'}, "douban:279962": {"reply_time": '"$NOW"'}, "douban:242806": {"reply_time": '"$NOW"'}, "douban:fangzi": {"reply_time": '"$NOW"'}, "douban:26926": {"reply_time": '"$NOW"'}, "douban:beijingzufang": {"reply_time": '"$NOW"'}, "douban:334449": {"reply_time": '"$NOW"'}, "douban:276176": {"reply_time": '"$NOW"'}}' > ./link-spider/output/link.meta
 ```
 
-Then, only one command is required to start zhaoxinwo service: `bash run.sh`
+Then, only one command is required to start zhaoxinwo service: `bash run.sh`.
+*Setting up it to run at 23：00 every day by adding `00 23 * * * cd $REPO && nohup bash run.sh &` to cron jobs is recommended.*
 
 
 Starting zhaoxinwo website
