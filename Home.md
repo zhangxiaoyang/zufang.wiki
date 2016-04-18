@@ -14,7 +14,7 @@ Starting zhaoxinwo service
 You should create `link.meta` file use the following scripts. zhaoxinwo's spider will only scrape data after `$NOW`.
 
 ```
-NOW=$(date +%s); echo '{"douban:257523": {"reply_time": '"$NOW"'}, "douban:sweethome": {"reply_time": '"$NOW"'}, "douban:262626": {"reply_time": '"$NOW"'}, "douban:279962": {"reply_time": '"$NOW"'}, "douban:242806": {"reply_time": '"$NOW"'}, "douban:fangzi": {"reply_time": '"$NOW"'}, "douban:26926": {"reply_time": '"$NOW"'}, "douban:beijingzufang": {"reply_time": '"$NOW"'}, "douban:334449": {"reply_time": '"$NOW"'}, "douban:276176": {"reply_time": '"$NOW"'}}' > ./link-spider/output/link.meta
+mkdir -p ./link-spider/output; NOW=$(date +%s); echo '{"douban:257523": {"reply_time": '"$NOW"'}, "douban:sweethome": {"reply_time": '"$NOW"'}, "douban:262626": {"reply_time": '"$NOW"'}, "douban:279962": {"reply_time": '"$NOW"'}, "douban:242806": {"reply_time": '"$NOW"'}, "douban:fangzi": {"reply_time": '"$NOW"'}, "douban:26926": {"reply_time": '"$NOW"'}, "douban:beijingzufang": {"reply_time": '"$NOW"'}, "douban:334449": {"reply_time": '"$NOW"'}, "douban:276176": {"reply_time": '"$NOW"'}}' > ./link-spider/output/link.meta
 ```
 
 Then, only one command is required to start zhaoxinwo service: `bash run.sh`
